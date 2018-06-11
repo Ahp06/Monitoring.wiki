@@ -1,6 +1,6 @@
 # Monitoring - Atelier connecté 
 
-##Sommaire 
+## Sommaire 
 ### I - ElasticSearch
 1. Initialisation de la connexion
 2. Rechercher/Créer/Supprimer un index
