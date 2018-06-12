@@ -11,13 +11,13 @@ super(InternalSettingsPreparer.prepareEnvironment(settings,null),
 
 
 Settings settings = Settings.builder()
-				.put("cluster.name","elasticsearch_integration")
-	.put("bootstrap.memory_lock",true)
-	.put("path.home", "target")
-	.put("transport.type", "netty4")
-	.put("http.enabled", false)
-	.put("http.type", "netty4")
-	.build();
+			    .put("cluster.name","elasticsearch_integration")
+	                    .put("bootstrap.memory_lock",true)
+	                    .put("path.home", "target")
+	                    .put("transport.type", "netty4")
+	                    .put("http.enabled", false)
+	                    .put("http.type", "netty4")
+	                    .build();
 
 	Node elasticSearchNode = new PluginNode(settings);
 
